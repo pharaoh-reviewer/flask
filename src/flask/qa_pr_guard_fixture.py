@@ -3,6 +3,3 @@
 
 def qa_unused_helper(value: str) -> str:
     return value
-
-
-
